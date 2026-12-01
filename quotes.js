@@ -4,7 +4,7 @@
 //   mobile  — 480px and narrower
 // Previous and next advance by one full page and wrap around at either end.
 const QUOTES_VISIBLE = {
-    desktop: 3,
+    desktop: 5,
     tablet: 2,
     mobile: 1,
 };

@@ -300,7 +300,7 @@ function pressKey(element, key, extras = {}) {
 
 test('page size lives in one config and gets smaller on narrow screens', () => {
     const layout = readQuoteLayout();
-    assert.equal(layout.desktop, 3);
+    assert.equal(layout.desktop, 5);
     assert.equal(layout.tablet, 2);
     assert.equal(layout.mobile, 1);
     assert.ok(layout.mobileWidth < layout.tabletWidth);

@@ -6,7 +6,7 @@ Plain static HTML, CSS, and JavaScript; no build step or packages required.
 
 The section shows one page of quotes at a time. Previous and next wrap around: from the last page, next returns to the first, and from the first page, previous jumps to the last. How many quotes are on a page is set in one place, `QUOTES_VISIBLE` at the top of `quotes.js`:
 
-- `desktop` — wider than 768px (default 3)
+- `desktop` — wider than 768px (default 5)
 - `tablet` — 481px through 768px (default 2)
 - `mobile` — 480px and narrower (default 1)
 
