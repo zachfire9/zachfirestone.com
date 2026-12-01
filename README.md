@@ -4,6 +4,12 @@ Plain static HTML, CSS, and JavaScript; no build step or packages required.
 
 ## Quotes
 
+The section shows one page of quotes at a time. Previous and next wrap around: from the last page, next returns to the first, and from the first page, previous jumps to the last. How many quotes are on a page is set in one place, `QUOTES_VISIBLE` at the top of `quotes.js`:
+
+- `desktop` — wider than 768px (default 3)
+- `tablet` — 481px through 768px (default 2)
+- `mobile` — 480px and narrower (default 1)
+
 Edit `quotes.json` in the site root to add, reorder, or remove quotes. It must be a JSON array of objects, each with a nonempty string `text` and an optional string `attribution`:
 
 ```json
