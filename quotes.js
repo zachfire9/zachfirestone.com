@@ -151,10 +151,10 @@ function mountQuoteCarousel(list, cards) {
 
     applyWindow();
     parent.insertBefore(carousel, list);
-    carousel.appendChild(list);
-    carousel.appendChild(position);
     carousel.appendChild(prev);
+    carousel.appendChild(position);
     carousel.appendChild(next);
+    carousel.appendChild(list);
 
     if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
         window.addEventListener('resize', applyWindow);

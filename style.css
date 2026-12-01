@@ -875,14 +875,15 @@ main {
     display: none !important;
 }
 
+/* Controls sit in a bar above the cards so the quotes keep the full content width. */
 .quotes-carousel {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr) auto;
     grid-template-areas:
-        "prev list next"
-        ". position .";
-    column-gap: 18px;
-    row-gap: 16px;
+        "prev position next"
+        "list list list";
+    column-gap: 16px;
+    row-gap: 20px;
     align-items: center;
 }
 
@@ -894,9 +895,11 @@ main {
 .quotes-position {
     grid-area: position;
     margin: 0;
+    align-self: center;
     text-align: center;
     font-family: var(--font-mono);
     font-size: 12px;
+    line-height: 1;
     letter-spacing: 2px;
     text-transform: uppercase;
     color: var(--text-secondary);
@@ -966,6 +969,7 @@ main {
             "position position position position"
             ". prev next .";
         column-gap: 12px;
+        row-gap: 16px;
     }
 
     .quotes-position {

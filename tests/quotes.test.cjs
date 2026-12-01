@@ -123,7 +123,8 @@ test('quote styling preserves whitespace and wraps long content; mobile nav has 
     assert.match(css, /\.quote-card\[hidden\]\s*\{[^}]*display:\s*none\s*!important;/);
     assert.match(css, /\.quotes-nav:focus-visible\s*\{/);
     assert.match(css, /\.quotes-nav:disabled\s*\{/);
-    assert.match(css, /@media \(max-width: 768px\)[\s\S]*\.quotes-carousel\s*\{/);
+    assert.match(css, /\.quotes-carousel\s*\{[^}]*"prev position next"\s*"list list list"/);
+    assert.match(css, /@media \(max-width: 768px\)[\s\S]*\.quotes-carousel\s*\{[^}]*"list list list list"/);
     assert.match(css, /@media \(max-width: 480px\)[\s\S]*\.nav\s*\{[^}]*flex-direction:\s*column;/);
 });
 
