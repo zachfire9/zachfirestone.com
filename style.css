@@ -871,6 +871,112 @@ main {
     font-size: 16px;
 }
 
+.quote-card[hidden] {
+    display: none !important;
+}
+
+/* Controls sit in a bar above the cards so the quotes keep the full content width. */
+.quotes-carousel {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+        "prev position next"
+        "list list list";
+    column-gap: 16px;
+    row-gap: 20px;
+    align-items: center;
+}
+
+.quotes-carousel > .quotes-list {
+    grid-area: list;
+    min-width: 0;
+}
+
+.quotes-position {
+    grid-area: position;
+    margin: 0;
+    align-self: center;
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    line-height: 1;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+}
+
+.quotes-nav {
+    align-self: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    color: var(--neon-cyan);
+    background: var(--bg-card);
+    border: 1px solid rgba(0, 240, 255, 0.35);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.quotes-nav-prev { grid-area: prev; }
+.quotes-nav-next { grid-area: next; }
+
+.quotes-nav:hover:not(:disabled),
+.quotes-nav:focus-visible:not(:disabled) {
+    background: rgba(0, 240, 255, 0.12);
+    border-color: var(--neon-cyan);
+    box-shadow: 0 0 18px var(--neon-cyan-glow);
+    color: #fff;
+}
+
+.quotes-nav:focus-visible {
+    outline: 2px solid var(--neon-cyan);
+    outline-offset: 3px;
+}
+
+.quotes-nav:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.quotes-chevron {
+    display: block;
+    width: 10px;
+    height: 10px;
+    border-top: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+}
+
+.quotes-chevron-prev {
+    transform: rotate(-135deg);
+    margin-left: 3px;
+}
+
+.quotes-chevron-next {
+    transform: rotate(45deg);
+    margin-right: 3px;
+}
+
+@media (max-width: 768px) {
+    .quotes-carousel {
+        grid-template-columns: 1fr auto auto 1fr;
+        grid-template-areas:
+            "list list list list"
+            "position position position position"
+            ". prev next .";
+        column-gap: 12px;
+        row-gap: 16px;
+    }
+
+    .quotes-position {
+        letter-spacing: 1px;
+    }
+}
+
 /* ---- Footer ---- */
 .footer {
     text-align: center;
