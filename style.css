@@ -741,10 +741,10 @@ main {
     margin-bottom: 28px;
 }
 
-/* One project fills the row; a second one sits beside it on wide screens. */
+/* Each project fills the row; the next card sits below it. */
 .projects-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
+    grid-template-columns: 1fr;
     gap: 24px;
 }
 
