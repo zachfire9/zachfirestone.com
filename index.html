@@ -237,6 +237,7 @@
                         </a>
                         <a class="project-link" href="https://github.com/zachfire9/financials-api" target="_blank" rel="noopener noreferrer">API code on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
                         <a class="project-link" href="https://github.com/zachfire9/financials-ui" target="_blank" rel="noopener noreferrer">UI code on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+                        <a class="project-link" href="https://github.com/zachfire9/financials-mcp" target="_blank" rel="noopener noreferrer">MCP server code on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
                     </div>
                     <p>
                         This app answers the question I kept coming back to: how long will my money
@@ -258,10 +259,20 @@
                         GitHub Actions. I built it in small, reviewable PRs and used AI-assisted development
                         throughout, the same way I work day to day.
                     </p>
+                    <p>
+                        I also wrote a Rust Model Context Protocol (MCP) server so assistants like Claude or any other agent
+                        can run the same retirement projections through the planner's API. You can ask in plain
+                        English instead of clicking through scenarios: run a projection, compare scenarios side by
+                        side, sweep one input across a range of values, find the maximum sustainable spending, or
+                        compare withdrawal-order options. It accepts the same JSON plan you export from the site,
+                        and it's deployed on AWS Lambda behind API Gateway with token auth.
+                    </p>
                     <div class="role-tech-stack" aria-label="Technologies used in Financials Planner">
                         <span>Go</span>
+                        <span>Rust</span>
                         <span>React</span>
                         <span>TypeScript</span>
+                        <span>MCP</span>
                         <span>AWS Lambda</span>
                         <span>API Gateway</span>
                         <span>S3 + CloudFront</span>
