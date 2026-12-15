@@ -280,6 +280,43 @@
                         <span>GitHub Actions</span>
                     </div>
                 </article>
+                <article class="project-card">
+                    <p class="project-kicker">AI agents <span class="role-separator">//</span> Open source</p>
+                    <h3 class="project-title">Agent Harness</h3>
+                    <div class="project-links">
+                        <a class="project-link-primary" href="https://github.com/zachfire9/agent-harness" target="_blank" rel="noopener noreferrer">
+                            Code on GitHub
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            <span class="visually-hidden">(opens in a new tab)</span>
+                        </a>
+                    </div>
+                    <p>
+                        I built an agent harness to understand how AI agents actually work under the hood. It's a small
+                        command-line app written in Go that connects to an OpenAI-compatible model. You can ask it a
+                        question or have an interactive chat with streamed replies, and the agent can use tools along
+                        the way: listing, reading and searching files in its workspace, or running a few allowlisted
+                        commands like <code>git status</code>, each of which you approve first.
+                    </p>
+                    <p>
+                        It handles a lot of the plumbing that makes an agent reliable. When a conversation gets long,
+                        it keeps the original goal and recent messages and summarizes older ones so everything fits
+                        the model's context window. You can turn on trace output to see the model calls, tool calls
+                        and context decisions, and it keeps structured run logs with secrets redacted. It can also
+                        run in the background as a scheduled service, for example to put together a daily brief from
+                        a Google Doc or local files and email it to you through Gmail.
+                    </p>
+                    <p>
+                        I built it one reviewable step at a time, with a pull request and deterministic tests for
+                        each agent concept, so the repo doubles as a walkthrough of how an agent harness fits
+                        together. I used AI-assisted development throughout, the same way I work day to day. GitHub
+                        Actions runs the tests on Linux and Windows and checks for known vulnerabilities, and tagged
+                        releases publish builds for Linux and Windows.
+                    </p>
+                    <div class="role-tech-stack" aria-label="Technologies used in Agent Harness">
+                        <span>Go</span>
+                        <span>GitHub Actions</span>
+                    </div>
+                </article>
             </div>
         </section>
 
